@@ -1,0 +1,1200 @@
+2025-10-16 13:48:11,932 - INFO - ================================================================================
+2025-10-16 13:48:11,934 - INFO - Initializing AutoReportGPT
+2025-10-16 13:48:11,934 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-16 13:48:11,935 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-16 13:48:11,936 - INFO - ================================================================================
+2025-10-16 13:48:11,937 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-16 13:48:11,938 - INFO - 
+================================================================================
+2025-10-16 13:48:11,939 - INFO - Starting report generation process
+2025-10-16 13:48:11,939 - INFO - ================================================================================
+2025-10-16 13:48:11,940 - INFO - Step 1: Defining agents...
+2025-10-16 13:48:11,980 - INFO - Step 2: Defining tasks...
+2025-10-16 13:48:11,989 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-16 13:48:12,102 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-16 13:48:12,209 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:48:59,886 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:48:59,890 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:48:59,942 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:49:04,245 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:49:04,247 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:49:04,287 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:49:12,306 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:49:12,308 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:49:12,402 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:49:59,072 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:49:59,074 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:49:59,231 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:50:14,458 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:50:14,460 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:50:14,528 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:50:43,233 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:50:43,237 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:50:43,375 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:51:05,203 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:51:05,207 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:51:05,288 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:51:10,829 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:51:10,836 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:51:10,932 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:51:15,204 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:51:15,208 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:51:15,304 - INFO - Step 5: Processing and storing results...
+2025-10-16 13:51:15,321 - INFO - ================================================================================
+2025-10-16 13:51:15,321 - INFO - Report generation completed successfully!
+2025-10-16 13:51:15,322 - INFO - ================================================================================
+
+2025-10-16 13:51:15,322 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-16 13:51:15,371 - INFO -   Adding section: Keywords
+2025-10-16 13:51:15,372 - INFO -   Adding section: Abstract
+2025-10-16 13:51:15,375 - INFO -   Adding section: Introduction
+2025-10-16 13:51:15,377 - INFO -   Adding section: Literature Review
+2025-10-16 13:51:15,387 - INFO -   Adding section: Methodology
+2025-10-16 13:51:15,411 - INFO - 
+================================================================================
+2025-10-16 13:51:15,414 - INFO - ================================================================================
+2025-10-16 13:51:15,415 - INFO - Output file: solar_energy_report.docx
+2025-10-16 13:51:15,415 - INFO - Log file: report_generation.log
+2025-10-16 13:51:15,415 - INFO - ================================================================================
+2025-10-16 13:52:13,314 - INFO - ================================================================================
+2025-10-16 13:52:13,314 - INFO - Initializing AutoReportGPT
+2025-10-16 13:52:13,314 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-16 13:52:13,314 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-16 13:52:13,314 - INFO - ================================================================================
+2025-10-16 13:52:13,314 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-16 13:52:13,314 - INFO - 
+================================================================================
+2025-10-16 13:52:13,314 - INFO - Starting report generation process
+2025-10-16 13:52:13,314 - INFO - ================================================================================
+2025-10-16 13:52:13,314 - INFO - Step 1: Defining agents...
+2025-10-16 13:52:13,361 - INFO - Step 2: Defining tasks...
+2025-10-16 13:52:13,366 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-16 13:52:13,369 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-16 13:52:13,419 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:52:38,595 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:52:38,599 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:52:38,659 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:52:39,566 - ERROR - HTTPSConnectionPool(host='telemetry.crewai.com', port=4319): Max retries exceeded with url: /v1/traces (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001FF12BB17D0>: Failed to resolve 'telemetry.crewai.com' ([Errno 11001] getaddrinfo failed)"))
+2025-10-16 13:52:44,313 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:52:44,328 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:52:44,431 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:52:53,263 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:52:53,263 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:52:53,359 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:53:14,668 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:53:14,675 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:53:14,794 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:53:36,397 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:53:36,403 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:53:36,501 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:53:56,341 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:53:56,348 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:53:56,432 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:54:12,293 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:54:12,301 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:54:12,409 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:54:19,118 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:54:19,125 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:54:19,225 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:54:25,359 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:54:25,365 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:54:25,470 - INFO - Step 5: Processing and storing results...
+2025-10-16 13:54:25,487 - INFO - ================================================================================
+2025-10-16 13:54:25,487 - INFO - Report generation completed successfully!
+2025-10-16 13:54:25,488 - INFO - ================================================================================
+
+2025-10-16 13:54:25,488 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-16 13:54:25,506 - INFO -   Adding section: Keywords
+2025-10-16 13:54:25,507 - INFO -   Adding section: Abstract
+2025-10-16 13:54:25,509 - INFO -   Adding section: Introduction
+2025-10-16 13:54:25,511 - INFO -   Adding section: Literature Review
+2025-10-16 13:54:25,521 - INFO -   Adding section: Methodology
+2025-10-16 13:54:25,543 - INFO - 
+================================================================================
+2025-10-16 13:54:25,546 - INFO - ================================================================================
+2025-10-16 13:54:25,546 - INFO - Output file: solar_energy_report.docx
+2025-10-16 13:54:25,547 - INFO - Log file: report_generation.log
+2025-10-16 13:54:25,547 - INFO - ================================================================================
+2025-10-16 13:59:20,690 - INFO - ================================================================================
+2025-10-16 13:59:20,690 - INFO - Initializing AutoReportGPT
+2025-10-16 13:59:20,690 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-16 13:59:20,690 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-16 13:59:20,690 - INFO - ================================================================================
+2025-10-16 13:59:20,690 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-16 13:59:20,690 - INFO - 
+================================================================================
+2025-10-16 13:59:20,690 - INFO - Starting report generation process
+2025-10-16 13:59:20,690 - INFO - ================================================================================
+2025-10-16 13:59:20,690 - INFO - Step 1: Defining agents...
+2025-10-16 13:59:20,706 - INFO - Step 2: Defining tasks...
+2025-10-16 13:59:20,722 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-16 13:59:20,738 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-16 13:59:20,784 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:59:23,781 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:59:23,785 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:59:23,828 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:59:27,751 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:59:27,753 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:59:27,809 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 13:59:41,239 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 13:59:41,243 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 13:59:41,378 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:00:08,700 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:00:08,705 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:00:08,784 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:00:30,078 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:00:30,093 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:00:30,203 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:00:48,384 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:00:48,394 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:00:48,444 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:01:06,531 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:01:06,546 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:01:06,640 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:01:12,219 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:01:12,234 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:01:12,375 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-16 14:01:16,407 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-16 14:01:16,407 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-16 14:01:16,470 - INFO - Step 5: Processing and storing results...
+2025-10-16 14:01:16,485 - INFO - ================================================================================
+2025-10-16 14:01:16,485 - INFO - Report generation completed successfully!
+2025-10-16 14:01:16,485 - INFO - ================================================================================
+
+2025-10-16 14:01:16,501 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-16 14:01:16,532 - INFO -   Adding section: Keywords
+2025-10-16 14:01:16,532 - INFO -   Adding section: Abstract
+2025-10-16 14:01:16,532 - INFO -   Adding section: Introduction
+2025-10-16 14:01:16,532 - INFO -   Adding section: Literature Review
+2025-10-16 14:01:16,548 - INFO -   Adding section: Methodology
+2025-10-16 14:01:16,579 - INFO - 
+================================================================================
+2025-10-16 14:01:16,579 - INFO - ================================================================================
+2025-10-16 14:01:16,595 - INFO - Output file: solar_energy_report.docx
+2025-10-16 14:01:16,595 - INFO - Log file: report_generation.log
+2025-10-16 14:01:16,595 - INFO - ================================================================================
+2025-10-19 13:34:06,656 - INFO - ================================================================================
+2025-10-19 13:34:06,656 - INFO - Initializing AutoReportGPT
+2025-10-19 13:34:06,657 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-19 13:34:06,657 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-19 13:34:06,658 - INFO - ================================================================================
+2025-10-19 13:34:06,659 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-19 13:34:06,660 - INFO - 
+================================================================================
+2025-10-19 13:34:06,660 - INFO - Starting report generation process
+2025-10-19 13:34:06,661 - INFO - ================================================================================
+2025-10-19 13:34:06,662 - INFO - Step 1: Defining agents...
+2025-10-19 13:34:06,702 - INFO - Step 2: Defining tasks...
+2025-10-19 13:34:06,710 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-19 13:34:06,828 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-19 13:34:06,946 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:34:12,356 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:34:12,359 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:34:12,405 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:34:16,077 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:34:16,085 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:34:16,153 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:34:23,491 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:34:23,496 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:34:23,577 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:34:34,562 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:34:34,567 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:34:34,632 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:35:25,386 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:35:25,389 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:35:25,530 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:35:41,272 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:35:41,286 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:35:41,363 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:35:54,435 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:35:54,450 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:35:54,560 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:35:59,611 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:35:59,611 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:35:59,737 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:36:09,045 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:36:09,076 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:36:09,154 - INFO - Step 5: Processing and storing results...
+2025-10-19 13:36:09,169 - INFO - ================================================================================
+2025-10-19 13:36:09,169 - INFO - Report generation completed successfully!
+2025-10-19 13:36:09,169 - INFO - ================================================================================
+
+2025-10-19 13:36:09,169 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-19 13:36:09,217 - INFO -   Adding section: Keywords
+2025-10-19 13:36:09,217 - INFO -   Adding section: Abstract
+2025-10-19 13:36:09,217 - INFO -   Adding section: Introduction
+2025-10-19 13:36:09,217 - INFO -   Adding section: Literature Review
+2025-10-19 13:36:09,248 - INFO -   Adding section: Methodology
+2025-10-19 13:36:09,281 - INFO - 
+================================================================================
+2025-10-19 13:36:09,281 - INFO - ================================================================================
+2025-10-19 13:36:09,281 - INFO - Output file: solar_energy_report.docx
+2025-10-19 13:36:09,281 - INFO - Log file: report_generation.log
+2025-10-19 13:36:09,297 - INFO - ================================================================================
+2025-10-19 13:39:21,816 - INFO - ================================================================================
+2025-10-19 13:39:21,816 - INFO - Initializing AutoReportGPT
+2025-10-19 13:39:21,816 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-19 13:39:21,816 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-19 13:39:21,816 - INFO - ================================================================================
+2025-10-19 13:39:21,816 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-19 13:39:21,816 - INFO - 
+================================================================================
+2025-10-19 13:39:21,816 - INFO - Starting report generation process
+2025-10-19 13:39:21,816 - INFO - ================================================================================
+2025-10-19 13:39:21,816 - INFO - Step 1: Defining agents...
+2025-10-19 13:39:21,859 - INFO - Step 2: Defining tasks...
+2025-10-19 13:39:21,864 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-19 13:39:21,880 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-19 13:39:21,958 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:39:26,281 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:39:26,297 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:39:26,361 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:39:30,197 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:39:30,197 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:39:30,263 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:39:40,298 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:39:40,352 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:39:40,430 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:40:03,948 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:40:03,952 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:40:04,024 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:40:52,598 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:40:52,602 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:40:52,723 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:41:10,085 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:41:10,102 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:41:10,184 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:41:18,091 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:41:18,091 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:41:18,216 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:41:24,559 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:41:24,559 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:41:24,684 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:41:28,808 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:41:28,823 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:41:28,980 - INFO - Step 5: Processing and storing results...
+2025-10-19 13:41:29,011 - INFO - ================================================================================
+2025-10-19 13:41:29,011 - INFO - Report generation completed successfully!
+2025-10-19 13:41:29,011 - INFO - ================================================================================
+
+2025-10-19 13:41:29,026 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-19 13:41:29,042 - INFO -   Adding section: Keywords
+2025-10-19 13:41:29,058 - INFO -   Adding section: Abstract
+2025-10-19 13:41:29,058 - INFO -   Adding section: Introduction
+2025-10-19 13:41:29,058 - INFO -   Adding section: Literature Review
+2025-10-19 13:41:29,089 - INFO -   Adding section: Methodology
+2025-10-19 13:41:29,105 - INFO - 
+================================================================================
+2025-10-19 13:41:29,105 - INFO - ================================================================================
+2025-10-19 13:41:29,105 - INFO - Output file: solar_energy_report.docx
+2025-10-19 13:41:29,105 - INFO - Log file: report_generation.log
+2025-10-19 13:41:29,105 - INFO - ================================================================================
+2025-10-19 13:51:56,861 - INFO - ================================================================================
+2025-10-19 13:51:56,861 - INFO - Initializing AutoReportGPT
+2025-10-19 13:51:56,861 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-19 13:51:56,877 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-19 13:51:56,877 - INFO - ================================================================================
+2025-10-19 13:51:56,877 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-19 13:51:56,877 - INFO - 
+================================================================================
+2025-10-19 13:51:56,877 - INFO - Starting report generation process
+2025-10-19 13:51:56,877 - INFO - ================================================================================
+2025-10-19 13:51:56,877 - INFO - Step 1: Defining agents...
+2025-10-19 13:51:56,907 - INFO - Step 2: Defining tasks...
+2025-10-19 13:51:56,921 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-19 13:51:56,948 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-19 13:51:57,024 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:52:07,331 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:52:07,342 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:52:07,402 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:52:11,240 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:52:11,240 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:52:11,345 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:52:17,863 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:52:17,866 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:52:17,944 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:52:49,952 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:52:49,955 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:52:50,107 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:53:12,213 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:53:12,217 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:53:12,314 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:53:22,090 - ERROR - HTTPSConnectionPool(host='telemetry.crewai.com', port=4319): Read timed out. (read timeout=30.0)
+2025-10-19 13:53:33,031 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:53:33,039 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:53:33,131 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:53:47,097 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:53:47,103 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:53:47,210 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:53:52,457 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:53:52,461 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:53:52,523 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 13:53:59,363 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 13:53:59,365 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 13:53:59,410 - INFO - Step 5: Processing and storing results...
+2025-10-19 13:53:59,421 - INFO - ================================================================================
+2025-10-19 13:53:59,421 - INFO - Report generation completed successfully!
+2025-10-19 13:53:59,421 - INFO - ================================================================================
+
+2025-10-19 13:53:59,421 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-19 13:53:59,445 - ERROR - Error during report generation: list index out of range
+Traceback (most recent call last):
+  File "f:\projects\report generator agent\report.py", line 488, in <module>
+    report_generator.save_report_docx("solar_energy_report.docx")
+  File "f:\projects\report generator agent\report.py", line 373, in save_report_docx
+    heading_para.runs[0].font.name = 'Times New Roman'
+    ~~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+2025-10-19 17:46:38,811 - INFO - ================================================================================
+2025-10-19 17:46:38,811 - INFO - Initializing AutoReportGPT
+2025-10-19 17:46:38,812 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-19 17:46:38,813 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-19 17:46:38,813 - INFO - ================================================================================
+2025-10-19 17:46:38,814 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-19 17:46:38,815 - INFO - 
+================================================================================
+2025-10-19 17:46:38,815 - INFO - Starting report generation process
+2025-10-19 17:46:38,816 - INFO - ================================================================================
+2025-10-19 17:46:38,816 - INFO - Step 1: Defining agents...
+2025-10-19 17:46:38,845 - INFO - [OK] Created 9 agents
+2025-10-19 17:46:38,845 - INFO - Step 2: Defining tasks...
+2025-10-19 17:46:38,849 - INFO - [OK] Created 9 tasks
+2025-10-19 17:46:38,850 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-19 17:46:38,901 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-19 17:46:38,989 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:46:44,503 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:46:44,510 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:46:44,700 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:46:51,500 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:46:51,582 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:46:51,671 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:47:03,578 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:47:03,606 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:47:03,909 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:47:21,162 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:47:21,175 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:47:21,885 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:47:37,434 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:47:37,439 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:47:37,807 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:47:55,367 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:47:55,374 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:47:55,527 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:48:09,686 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:48:09,971 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:48:10,129 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:48:13,365 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:48:13,420 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:48:13,467 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-19 17:48:18,211 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-19 17:48:18,214 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-19 17:48:18,315 - INFO - [OK] Crew execution completed
+2025-10-19 17:48:18,316 - INFO - Step 5: Processing and storing results...
+2025-10-19 17:48:18,317 - INFO -   [OK] Processed section 1/9: title_and_keywords_generator
+2025-10-19 17:48:18,317 - INFO -   [OK] Processed section 2/9: abstract_writer
+2025-10-19 17:48:18,318 - INFO -   [OK] Processed section 3/9: introduction_writer
+2025-10-19 17:48:18,320 - INFO -   [OK] Processed section 4/9: literature_review_specialist
+2025-10-19 17:48:18,321 - INFO -   [OK] Processed section 5/9: methodology_designer
+2025-10-19 17:48:18,321 - INFO - ================================================================================
+2025-10-19 17:48:18,322 - INFO - Report generation completed successfully!
+2025-10-19 17:48:18,322 - INFO - ================================================================================
+
+2025-10-19 17:48:18,323 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-19 17:48:18,474 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-19 17:48:18,474 - INFO - 
+================================================================================
+2025-10-19 17:48:18,475 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-19 17:48:18,475 - INFO - ================================================================================
+2025-10-19 17:48:18,476 - INFO - Output file: solar_energy_report.docx
+2025-10-19 17:48:18,476 - INFO - Log file: report_generation.log
+2025-10-19 17:48:18,477 - INFO - ================================================================================
+2025-10-20 12:35:05,564 - INFO - ================================================================================
+2025-10-20 12:35:05,564 - INFO - Initializing AutoReportGPT
+2025-10-20 12:35:05,564 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 12:35:05,565 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 12:35:05,565 - INFO - ================================================================================
+2025-10-20 12:35:05,566 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 12:35:05,566 - INFO - 
+================================================================================
+2025-10-20 12:35:05,567 - INFO - Starting report generation process
+2025-10-20 12:35:05,567 - INFO - ================================================================================
+2025-10-20 12:35:05,568 - INFO - Step 1: Defining agents...
+2025-10-20 12:35:05,589 - INFO - [OK] Created 9 agents
+2025-10-20 12:35:05,589 - INFO - Step 2: Defining tasks...
+2025-10-20 12:35:05,591 - INFO - [OK] Created 9 tasks
+2025-10-20 12:35:05,592 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-20 12:35:05,700 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-20 12:35:05,797 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:35:09,333 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:35:09,341 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:35:09,417 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:35:13,708 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:35:13,720 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:35:13,831 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:35:27,072 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:35:27,078 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:35:27,194 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:35:40,462 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:35:40,465 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:35:40,563 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:36:20,500 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:36:20,503 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:36:20,597 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:37:09,152 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:37:09,160 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:37:09,257 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:37:19,942 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:37:19,953 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:37:20,057 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:37:24,316 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:37:24,320 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:37:24,390 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:37:30,928 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:37:30,933 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:37:31,026 - INFO - [OK] Crew execution completed
+2025-10-20 12:37:31,027 - INFO - Step 5: Processing and storing results...
+2025-10-20 12:37:31,027 - INFO -   [OK] Processed section 1/9: title_and_keywords_generator
+2025-10-20 12:37:31,027 - INFO -   [OK] Processed section 2/9: abstract_writer
+2025-10-20 12:37:31,027 - INFO -   [OK] Processed section 3/9: introduction_writer
+2025-10-20 12:37:31,029 - INFO -   [OK] Processed section 4/9: literature_review_specialist
+2025-10-20 12:37:31,029 - INFO -   [OK] Processed section 5/9: methodology_designer
+2025-10-20 12:37:31,029 - INFO - ================================================================================
+2025-10-20 12:37:31,030 - INFO - Report generation completed successfully!
+2025-10-20 12:37:31,030 - INFO - ================================================================================
+
+2025-10-20 12:37:31,031 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 12:37:31,031 - INFO - Target page limit: 15 pages
+2025-10-20 12:37:31,104 - INFO - Word budget per section: ~541 words
+2025-10-20 12:37:31,157 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 12:37:31,157 - INFO - 
+================================================================================
+2025-10-20 12:37:31,157 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 12:37:31,158 - INFO - ================================================================================
+2025-10-20 12:37:31,158 - INFO - Output file: solar_energy_report.docx
+2025-10-20 12:37:31,158 - INFO - Target pages: 15
+2025-10-20 12:37:31,159 - INFO - Log file: report_generation.log
+2025-10-20 12:37:31,159 - INFO - ================================================================================
+2025-10-20 12:42:49,778 - INFO - ================================================================================
+2025-10-20 12:42:49,779 - INFO - Initializing AutoReportGPT
+2025-10-20 12:42:49,779 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 12:42:49,779 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 12:42:49,780 - INFO - ================================================================================
+2025-10-20 12:42:49,780 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 12:42:49,780 - INFO - 
+================================================================================
+2025-10-20 12:42:49,781 - INFO - Starting report generation process
+2025-10-20 12:42:49,781 - INFO - ================================================================================
+2025-10-20 12:42:49,781 - INFO - Step 1: Defining agents...
+2025-10-20 12:42:49,795 - INFO - [OK] Created 9 agents
+2025-10-20 12:42:49,796 - INFO - Step 2: Defining tasks...
+2025-10-20 12:42:49,797 - INFO - [OK] Created 9 tasks
+2025-10-20 12:42:49,798 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-20 12:42:49,816 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-20 12:42:49,867 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:42:53,775 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:42:53,778 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:42:53,828 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:42:57,451 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:42:57,454 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:42:57,503 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:43:08,691 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:43:08,694 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:43:08,788 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:43:32,738 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:43:32,740 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:43:32,877 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:44:00,702 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:44:00,705 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:44:00,819 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:44:17,385 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:44:17,390 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:44:17,521 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:44:40,742 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:44:40,746 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:44:40,852 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:44:47,676 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:44:47,678 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:44:47,747 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:44:52,101 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:44:52,112 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:44:52,205 - INFO - [OK] Crew execution completed
+2025-10-20 12:44:52,205 - INFO - Step 5: Processing and storing results...
+2025-10-20 12:44:52,206 - INFO -   [OK] Processed section 1/9: title_and_keywords_generator
+2025-10-20 12:44:52,207 - INFO -   [OK] Processed section 2/9: abstract_writer
+2025-10-20 12:44:52,207 - INFO -   [OK] Processed section 3/9: introduction_writer
+2025-10-20 12:44:52,209 - INFO -   [OK] Processed section 4/9: literature_review_specialist
+2025-10-20 12:44:52,209 - INFO -   [OK] Processed section 5/9: methodology_designer
+2025-10-20 12:44:52,210 - INFO - ================================================================================
+2025-10-20 12:44:52,211 - INFO - Report generation completed successfully!
+2025-10-20 12:44:52,211 - INFO - ================================================================================
+
+2025-10-20 12:44:52,212 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 12:44:52,213 - INFO - Target page limit: 15 pages
+2025-10-20 12:44:52,307 - INFO - Word budget per section: ~541 words
+2025-10-20 12:44:52,368 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 12:44:52,368 - INFO - 
+================================================================================
+2025-10-20 12:44:52,368 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 12:44:52,369 - INFO - ================================================================================
+2025-10-20 12:44:52,370 - INFO - Output file: solar_energy_report.docx
+2025-10-20 12:44:52,370 - INFO - Target pages: 15
+2025-10-20 12:44:52,371 - INFO - Log file: report_generation.log
+2025-10-20 12:44:52,371 - INFO - ================================================================================
+2025-10-20 12:55:03,095 - INFO - ================================================================================
+2025-10-20 12:55:03,096 - INFO - Initializing AutoReportGPT
+2025-10-20 12:55:03,096 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 12:55:03,097 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 12:55:03,097 - INFO - ================================================================================
+2025-10-20 12:55:03,098 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 12:55:03,099 - INFO - 
+================================================================================
+2025-10-20 12:55:03,100 - INFO - Starting report generation process
+2025-10-20 12:55:03,100 - INFO - ================================================================================
+2025-10-20 12:55:03,100 - INFO - Step 1: Defining agents...
+2025-10-20 12:55:03,129 - INFO - [OK] Created 19 agents
+2025-10-20 12:55:03,130 - INFO - Step 2: Defining tasks...
+2025-10-20 12:55:03,132 - INFO - [OK] Created 9 tasks
+2025-10-20 12:55:03,132 - INFO - Step 3: Creating crew and executing tasks...
+2025-10-20 12:55:03,167 - INFO - Step 4: Running crew kickoff (this may take a while)...
+2025-10-20 12:55:03,229 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:55:06,609 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:55:06,613 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:55:06,663 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:55:10,305 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:55:10,307 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:55:10,364 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:55:17,575 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:55:17,577 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:55:17,637 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:55:51,974 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:55:51,977 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:55:52,063 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:56:42,416 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:56:42,427 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:56:42,582 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:57:01,417 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:57:01,422 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:57:01,528 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:57:14,377 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:57:14,380 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:57:14,485 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:57:21,929 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:57:21,934 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:57:22,022 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:57:29,141 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:57:29,145 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:57:29,232 - INFO - [OK] Crew execution completed
+2025-10-20 12:57:29,233 - INFO - Step 5: Processing and storing results...
+2025-10-20 12:57:29,233 - INFO -   [OK] Processed section 1/9: title_and_keywords_generator
+2025-10-20 12:57:29,233 - INFO -   [OK] Processed section 2/9: abstract_writer
+2025-10-20 12:57:29,234 - INFO -   [OK] Processed section 3/9: introduction_writer
+2025-10-20 12:57:29,235 - INFO -   [OK] Processed section 4/9: literature_review_specialist
+2025-10-20 12:57:29,235 - INFO -   [OK] Processed section 5/9: methodology_designer
+2025-10-20 12:57:29,235 - INFO - ================================================================================
+2025-10-20 12:57:29,236 - INFO - Report generation completed successfully!
+2025-10-20 12:57:29,236 - INFO - ================================================================================
+
+2025-10-20 12:57:29,236 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 12:57:29,237 - INFO - Target page limit: 15 pages
+2025-10-20 12:57:29,271 - INFO - Word budget per section: ~541 words
+2025-10-20 12:57:29,321 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 12:57:29,322 - INFO - 
+================================================================================
+2025-10-20 12:57:29,322 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 12:57:29,322 - INFO - ================================================================================
+2025-10-20 12:57:29,323 - INFO - Output file: solar_energy_report.docx
+2025-10-20 12:57:29,323 - INFO - Target pages: 15
+2025-10-20 12:57:29,323 - INFO - Log file: report_generation.log
+2025-10-20 12:57:29,324 - INFO - ================================================================================
+2025-10-20 12:59:14,548 - INFO - ================================================================================
+2025-10-20 12:59:14,548 - INFO - Initializing AutoReportGPT
+2025-10-20 12:59:14,549 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 12:59:14,549 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 12:59:14,550 - INFO - ================================================================================
+2025-10-20 12:59:14,550 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 12:59:14,551 - INFO - 
+================================================================================
+2025-10-20 12:59:14,551 - INFO - MULTI-STAGE REPORT GENERATION PROCESS
+2025-10-20 12:59:14,551 - INFO - ================================================================================
+2025-10-20 12:59:14,552 - INFO - Step 1: Defining agents (Planning + Subagents + Formatter + Summarizer)...
+2025-10-20 12:59:14,584 - INFO - [OK] Created 19 specialized agents
+2025-10-20 12:59:14,593 - INFO - [OK] Created 18 tasks across multiple stages
+2025-10-20 12:59:14,593 - INFO - Step 3: Creating crew with parallel execution capability...
+2025-10-20 12:59:14,661 - INFO - Step 4: Running crew kickoff...
+2025-10-20 12:59:14,662 - INFO -   -> Stage 1: Planning agent confirms structure
+2025-10-20 12:59:14,662 - INFO -   -> Stage 2: Subagents generate specialized content (parallel where possible)
+2025-10-20 12:59:14,662 - INFO -   -> Stage 3: Formatter polishes all sections
+2025-10-20 12:59:14,663 - INFO -   -> Stage 4: Summarizer creates executive summary
+2025-10-20 12:59:14,663 - INFO - (This may take 15-30 minutes depending on API speed)...
+2025-10-20 12:59:14,748 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:59:32,546 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:59:32,554 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:59:32,763 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:59:35,013 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:59:35,021 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:59:35,105 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:59:38,914 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:59:38,916 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:59:38,964 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 12:59:45,644 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 12:59:45,648 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 12:59:45,732 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:00:09,412 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:00:09,419 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:00:09,573 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:00:36,107 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:00:36,549 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:00:36,644 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:00:51,449 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:00:51,456 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:00:51,637 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:02,511 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:02,519 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:02,666 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:14,847 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:14,852 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:14,964 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:23,180 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:23,187 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:23,324 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:31,576 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:31,579 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:31,670 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:37,667 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:37,670 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:37,746 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:48,330 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:48,337 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:48,456 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:52,732 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:52,737 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:52,845 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:01:55,315 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:01:55,319 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:01:55,420 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:02:08,928 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:02:08,935 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:02:09,050 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:03:05,351 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:03:05,361 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:03:05,763 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:03:13,449 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:03:13,452 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:03:13,563 - INFO - [OK] Crew execution completed - all stages finished
+2025-10-20 13:03:13,564 - INFO - Step 5: Processing and mapping results to sections...
+2025-10-20 13:03:13,564 - INFO -   [OK] Processed 1/18: planning
+2025-10-20 13:03:13,564 - INFO -   [OK] Processed 2/18: title
+2025-10-20 13:03:13,565 - INFO -   [OK] Processed 3/18: abstract
+2025-10-20 13:03:13,567 - INFO -   [OK] Processed 4/18: introduction
+2025-10-20 13:03:13,568 - INFO -   [OK] Processed 5/18: literature_review
+2025-10-20 13:03:13,568 - INFO - ================================================================================
+2025-10-20 13:03:13,568 - INFO - MULTI-STAGE REPORT GENERATION COMPLETE!
+2025-10-20 13:03:13,569 - INFO - ================================================================================
+
+2025-10-20 13:03:13,569 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 13:03:13,569 - INFO - Target page limit: 15 pages
+2025-10-20 13:03:13,614 - INFO - Word budget per section: ~433 words
+2025-10-20 13:03:13,694 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 13:03:13,695 - INFO - 
+================================================================================
+2025-10-20 13:03:13,695 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 13:03:13,696 - INFO - ================================================================================
+2025-10-20 13:03:13,696 - INFO - Output file: solar_energy_report.docx
+2025-10-20 13:03:13,696 - INFO - Target pages: 15
+2025-10-20 13:03:13,697 - INFO - Log file: report_generation.log
+2025-10-20 13:03:13,697 - INFO - ================================================================================
+2025-10-20 13:07:13,860 - INFO - ================================================================================
+2025-10-20 13:07:13,861 - INFO - Initializing AutoReportGPT
+2025-10-20 13:07:13,861 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 13:07:13,862 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 13:07:13,862 - INFO - ================================================================================
+2025-10-20 13:07:13,863 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 13:07:13,864 - INFO - 
+================================================================================
+2025-10-20 13:07:13,864 - INFO - MULTI-STAGE REPORT GENERATION PROCESS
+2025-10-20 13:07:13,865 - INFO - ================================================================================
+2025-10-20 13:07:13,865 - INFO - Step 1: Defining agents (Planning + Subagents + Formatter + Summarizer)...
+2025-10-20 13:07:13,922 - INFO - [OK] Created 19 specialized agents
+2025-10-20 13:07:13,937 - INFO - [OK] Created 18 tasks across multiple stages
+2025-10-20 13:07:13,937 - INFO - Step 3: Creating crew with parallel execution capability...
+2025-10-20 13:07:13,999 - INFO - Step 4: Running crew kickoff...
+2025-10-20 13:07:13,999 - INFO -   -> Stage 1: Planning agent confirms structure
+2025-10-20 13:07:14,000 - INFO -   -> Stage 2: Subagents generate specialized content (parallel where possible)
+2025-10-20 13:07:14,000 - INFO -   -> Stage 3: Formatter polishes all sections
+2025-10-20 13:07:14,001 - INFO -   -> Stage 4: Summarizer creates executive summary
+2025-10-20 13:07:14,001 - INFO - (This may take 15-30 minutes depending on API speed)...
+2025-10-20 13:07:14,172 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:07:30,293 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:07:30,300 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:07:30,461 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:07:31,852 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:07:31,856 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:07:31,983 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:07:35,473 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:07:35,482 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:07:35,587 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:07:43,354 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:07:43,358 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:07:43,432 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:04,142 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:04,151 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:04,298 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:15,210 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:15,216 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:15,319 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:26,763 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:26,766 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:26,897 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:35,858 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:35,864 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:36,016 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:49,381 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:49,387 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:49,491 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:08:57,093 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:08:57,096 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:08:57,231 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:05,630 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:05,637 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:05,730 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:12,463 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:12,495 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:12,633 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:20,653 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:20,657 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:20,754 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:25,142 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:25,147 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:25,276 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:27,424 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:27,430 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:27,550 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:09:41,954 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:09:41,958 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:09:42,069 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:10:27,371 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:10:27,375 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:10:27,775 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:10:33,573 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:10:33,577 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:10:33,683 - INFO - [OK] Crew execution completed - all stages finished
+2025-10-20 13:10:33,683 - INFO - Step 5: Processing and mapping results to sections...
+2025-10-20 13:10:33,684 - INFO -   [OK] Processed 1/18: planning (3691 chars)
+2025-10-20 13:10:33,684 - INFO -   [OK] Processed 2/18: title (18 chars)
+2025-10-20 13:10:33,684 - INFO -   [OK] Processed 3/18: abstract (19 chars)
+2025-10-20 13:10:33,687 - INFO -   [OK] Processed 4/18: introduction (147065 chars)
+2025-10-20 13:10:33,687 - INFO -   [OK] Processed 5/18: literature_review (143 chars)
+2025-10-20 13:10:33,687 - INFO - ================================================================================
+2025-10-20 13:10:33,688 - INFO - MULTI-STAGE REPORT GENERATION COMPLETE!
+2025-10-20 13:10:33,688 - INFO - ================================================================================
+
+2025-10-20 13:10:33,689 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 13:10:33,689 - INFO - Target page limit: 15 pages
+2025-10-20 13:10:33,729 - INFO - Word budget per section: ~433 words
+2025-10-20 13:10:33,808 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 13:10:33,808 - INFO - 
+================================================================================
+2025-10-20 13:10:33,809 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 13:10:33,809 - INFO - ================================================================================
+2025-10-20 13:10:33,811 - INFO - Output file: solar_energy_report.docx
+2025-10-20 13:10:33,811 - INFO - Target pages: 15
+2025-10-20 13:10:33,812 - INFO - Log file: report_generation.log
+2025-10-20 13:10:33,812 - INFO - ================================================================================
+2025-10-20 13:18:12,007 - INFO - ================================================================================
+2025-10-20 13:18:12,008 - INFO - Initializing AutoReportGPT
+2025-10-20 13:18:12,008 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 13:18:12,008 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 13:18:12,008 - INFO - ================================================================================
+2025-10-20 13:18:12,008 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 13:18:12,008 - INFO - 
+================================================================================
+2025-10-20 13:18:12,009 - INFO - MULTI-STAGE REPORT GENERATION PROCESS
+2025-10-20 13:18:12,009 - INFO - ================================================================================
+2025-10-20 13:18:12,009 - INFO - Step 1: Defining agents (Planning + Subagents + Formatter + Summarizer)...
+2025-10-20 13:18:12,036 - INFO - [OK] Created 19 specialized agents
+2025-10-20 13:18:12,044 - INFO - [OK] Created 18 tasks across multiple stages
+2025-10-20 13:18:12,044 - INFO - Step 3: Creating crew with parallel execution capability...
+2025-10-20 13:18:12,076 - INFO - Step 4: Running crew kickoff...
+2025-10-20 13:18:12,076 - INFO -   -> Stage 1: Planning agent confirms structure
+2025-10-20 13:18:12,076 - INFO -   -> Stage 2: Subagents generate specialized content (parallel where possible)
+2025-10-20 13:18:12,076 - INFO -   -> Stage 3: Formatter polishes all sections
+2025-10-20 13:18:12,076 - INFO -   -> Stage 4: Summarizer creates executive summary
+2025-10-20 13:18:12,077 - INFO - (This may take 15-30 minutes depending on API speed)...
+2025-10-20 13:18:12,148 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:18:30,846 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:18:30,853 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:18:30,940 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:18:32,780 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:18:32,783 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:18:32,812 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:18:35,861 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:18:35,863 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:18:35,883 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:18:42,763 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:18:42,767 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:18:42,801 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:18:59,888 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:18:59,890 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:18:59,911 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:19:10,811 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:19:10,816 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:19:10,841 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:19:22,753 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:19:22,759 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:19:22,827 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:19:32,630 - ERROR - HTTPSConnectionPool(host='telemetry.crewai.com', port=4319): Read timed out. (read timeout=30.0)
+2025-10-20 13:19:34,124 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:19:34,131 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:19:34,222 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:19:50,022 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:19:50,028 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:19:50,086 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:19:56,682 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:19:56,684 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:19:56,709 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:05,556 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:05,560 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:05,590 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:10,864 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:10,866 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:10,918 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:21,859 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:21,864 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:21,918 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:26,240 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:26,245 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:26,296 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:28,798 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:28,800 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:28,848 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:20:43,645 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:20:43,647 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:20:43,675 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:21:31,958 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:21:32,021 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:21:32,083 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:21:40,284 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:21:40,289 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:21:40,345 - INFO - [OK] Crew execution completed - all stages finished
+2025-10-20 13:21:40,345 - INFO - Step 5: Processing and mapping results to sections...
+2025-10-20 13:21:40,345 - INFO -   [OK] Processed 1/18: planning (4484 chars)
+2025-10-20 13:21:40,345 - INFO -   [OK] Processed 2/18: title (18 chars)
+2025-10-20 13:21:40,345 - INFO -   [OK] Processed 3/18: abstract (19 chars)
+2025-10-20 13:21:40,348 - INFO -   [OK] Processed 4/18: introduction (155647 chars)
+2025-10-20 13:21:40,348 - INFO -   [OK] Processed 5/18: literature_review (144 chars)
+2025-10-20 13:21:40,348 - INFO - ================================================================================
+2025-10-20 13:21:40,348 - INFO - MULTI-STAGE REPORT GENERATION COMPLETE!
+2025-10-20 13:21:40,348 - INFO - ================================================================================
+
+2025-10-20 13:21:40,348 - INFO - DEBUG: Stored section keys:
+2025-10-20 13:21:40,348 - INFO -   - planning: 4484 chars
+2025-10-20 13:21:40,348 - INFO -   - title: 18 chars
+2025-10-20 13:21:40,349 - INFO -   - abstract: 19 chars
+2025-10-20 13:21:40,349 - INFO -   - introduction: 155647 chars
+2025-10-20 13:21:40,349 - INFO -   - literature_review: 144 chars
+2025-10-20 13:21:40,349 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 13:21:40,349 - INFO - Target page limit: 15 pages
+2025-10-20 13:21:40,383 - INFO - Word budget per section: ~433 words
+2025-10-20 13:21:40,449 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 13:21:40,449 - INFO - 
+================================================================================
+2025-10-20 13:21:40,450 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 13:21:40,450 - INFO - ================================================================================
+2025-10-20 13:21:40,450 - INFO - Output file: solar_energy_report.docx
+2025-10-20 13:21:40,450 - INFO - Target pages: 15
+2025-10-20 13:21:40,450 - INFO - Log file: report_generation.log
+2025-10-20 13:21:40,450 - INFO - ================================================================================
+2025-10-20 13:46:13,315 - INFO - ================================================================================
+2025-10-20 13:46:13,315 - INFO - Initializing AutoReportGPT
+2025-10-20 13:46:13,315 - INFO - Project Title: Generation of Rooftop Solar Energy Potential Map Using Machine Learning
+2025-10-20 13:46:13,315 - INFO - Description: Predict rooftop solar energy generation potential using deep learning models on satellite images.
+2025-10-20 13:46:13,315 - INFO - ================================================================================
+2025-10-20 13:46:13,315 - INFO - Model initialized: Gemini 2.0 Flash
+2025-10-20 13:46:13,315 - INFO - 
+================================================================================
+2025-10-20 13:46:13,315 - INFO - MULTI-STAGE REPORT GENERATION PROCESS
+2025-10-20 13:46:13,315 - INFO - ================================================================================
+2025-10-20 13:46:13,315 - INFO - Step 1: Defining agents (Planning + Subagents + Formatter + Summarizer)...
+2025-10-20 13:46:13,330 - INFO - [OK] Created 19 specialized agents
+2025-10-20 13:46:13,330 - INFO - [OK] Created 18 tasks across multiple stages
+2025-10-20 13:46:13,330 - INFO - Step 3: Creating crew with parallel execution capability...
+2025-10-20 13:46:13,364 - INFO - Step 4: Running crew kickoff...
+2025-10-20 13:46:13,364 - INFO -   -> Stage 1: Planning agent confirms structure
+2025-10-20 13:46:13,364 - INFO -   -> Stage 2: Subagents generate specialized content (parallel where possible)
+2025-10-20 13:46:13,364 - INFO -   -> Stage 3: Formatter polishes all sections
+2025-10-20 13:46:13,364 - INFO -   -> Stage 4: Summarizer creates executive summary
+2025-10-20 13:46:13,364 - INFO - (This may take 15-30 minutes depending on API speed)...
+2025-10-20 13:46:13,414 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:46:26,717 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:46:26,720 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:46:26,779 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:46:28,379 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:46:28,385 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:46:28,443 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:46:31,789 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:46:31,792 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:46:31,832 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:46:38,715 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:46:38,717 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:46:38,759 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:47:12,533 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:47:12,537 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:47:12,575 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:47:22,754 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:47:22,758 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:47:22,814 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:47:37,599 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:47:37,601 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:47:37,624 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:47:47,010 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:47:47,019 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:47:47,071 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:47:58,576 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:47:58,586 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:47:58,624 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:04,726 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:04,728 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:04,754 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:12,193 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:12,198 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:12,263 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:18,774 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:18,777 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:18,814 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:26,842 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:26,845 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:26,894 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:31,572 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:31,573 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:31,602 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:33,915 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:33,918 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:33,968 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:48:54,790 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:48:54,796 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:48:54,848 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:49:46,122 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:49:46,122 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:49:46,162 - INFO - 
+LiteLLM completion() model= gemini-2.0-flash-exp; provider = gemini
+2025-10-20 13:49:54,176 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash-exp:generateContent?key=api "HTTP/1.1 200 OK"
+2025-10-20 13:49:54,176 - INFO - Wrapper: Completed Call, calling success_handler
+2025-10-20 13:49:54,223 - INFO - [OK] Crew execution completed - all stages finished
+2025-10-20 13:49:54,223 - INFO - Step 5: Processing and mapping results to sections...
+2025-10-20 13:49:54,223 - INFO - Found 18 task outputs
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 1/18: planning (6739 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 2/18: title (247 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 3/18: abstract (1568 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 4/18: introduction (4424 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 5/18: literature_review (10212 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 6/18: data_acquisition (5355 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 7/18: data_preprocessing (8907 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 8/18: model_training (6150 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 9/18: model_evaluation (7220 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 10/18: architecture (3671 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 11/18: deployment (4817 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 12/18: results (4155 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 13/18: discussion (4655 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 14/18: conclusion (2553 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 15/18: acknowledgments (847 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 16/18: references (5228 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 17/18: formatted_report (37974 chars)
+2025-10-20 13:49:54,223 - INFO -   [OK] Processed 18/18: executive_summary (4531 chars)
+2025-10-20 13:49:54,223 - INFO - ================================================================================
+2025-10-20 13:49:54,223 - INFO - MULTI-STAGE REPORT GENERATION COMPLETE!
+2025-10-20 13:49:54,223 - INFO - ================================================================================
+
+2025-10-20 13:49:54,223 - INFO - DEBUG: Stored section keys:
+2025-10-20 13:49:54,223 - INFO -   - planning: 6739 chars
+2025-10-20 13:49:54,223 - INFO -   - title: 247 chars
+2025-10-20 13:49:54,223 - INFO -   - abstract: 1568 chars
+2025-10-20 13:49:54,223 - INFO -   - introduction: 4424 chars
+2025-10-20 13:49:54,223 - INFO -   - literature_review: 10212 chars
+2025-10-20 13:49:54,223 - INFO -   - data_acquisition: 5355 chars
+2025-10-20 13:49:54,223 - INFO -   - data_preprocessing: 8907 chars
+2025-10-20 13:49:54,223 - INFO -   - model_training: 6150 chars
+2025-10-20 13:49:54,223 - INFO -   - model_evaluation: 7220 chars
+2025-10-20 13:49:54,223 - INFO -   - architecture: 3671 chars
+2025-10-20 13:49:54,223 - INFO -   - deployment: 4817 chars
+2025-10-20 13:49:54,223 - INFO -   - results: 4155 chars
+2025-10-20 13:49:54,223 - INFO -   - discussion: 4655 chars
+2025-10-20 13:49:54,223 - INFO -   - conclusion: 2553 chars
+2025-10-20 13:49:54,223 - INFO -   - acknowledgments: 847 chars
+2025-10-20 13:49:54,223 - INFO -   - references: 5228 chars
+2025-10-20 13:49:54,223 - INFO -   - formatted_report: 37974 chars
+2025-10-20 13:49:54,223 - INFO -   - executive_summary: 4531 chars
+2025-10-20 13:49:54,223 - INFO - Saving report to Word document: solar_energy_report.docx
+2025-10-20 13:49:54,223 - INFO - Target page limit: 15 pages
+2025-10-20 13:49:54,254 - INFO - Word budget per section: ~433 words
+2025-10-20 13:49:54,301 - INFO -   Processing references section with enhanced cleaning
+2025-10-20 13:49:54,301 - INFO -   Extracted 1 references using smart parsing
+2025-10-20 13:49:54,313 - INFO - [OK] Report saved successfully to solar_energy_report.docx
+2025-10-20 13:49:54,313 - INFO - 
+================================================================================
+2025-10-20 13:49:54,313 - INFO - [OK] REPORT GENERATION COMPLETE
+2025-10-20 13:49:54,313 - INFO - ================================================================================
+2025-10-20 13:49:54,313 - INFO - Output file: solar_energy_report.docx
+2025-10-20 13:49:54,313 - INFO - Target pages: 15
+2025-10-20 13:49:54,313 - INFO - Log file: report_generation.log
+2025-10-20 13:49:54,313 - INFO - ================================================================================
